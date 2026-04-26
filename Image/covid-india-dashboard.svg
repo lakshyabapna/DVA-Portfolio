@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Covid 19 India Dashboard Cover</title>
+  <desc id="desc">Decorative project cover for Covid 19 India dashboard portfolio card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="160" cy="120" r="180" fill="#f472b6" opacity="0.15"/>
+  <circle cx="1020" cy="500" r="220" fill="#38bdf8" opacity="0.12"/>
+  <rect x="105" y="118" width="990" height="394" rx="28" fill="#111827" stroke="#334155" stroke-width="3"/>
+  <text x="140" y="205" fill="#c084fc" font-family="Arial, sans-serif" font-size="28" font-weight="700">TABLEAU DASHBOARD</text>
+  <text x="140" y="280" fill="#f8fafc" font-family="Arial, sans-serif" font-size="64" font-weight="700">Covid-19 India</text>
+  <text x="140" y="350" fill="#f8fafc" font-family="Arial, sans-serif" font-size="64" font-weight="700">Dashboard</text>
+  <text x="140" y="410" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="30">State-wise trends, case summaries, and public health insights</text>
+  <rect x="140" y="440" width="164" height="52" rx="26" fill="#7c3aed"/>
+  <text x="177" y="474" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Tableau</text>
+</svg>

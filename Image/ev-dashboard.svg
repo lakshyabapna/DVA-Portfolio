@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">EV Dashboard Cover</title>
+  <desc id="desc">Decorative project cover for EV dashboard portfolio card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="110" r="170" fill="#22c55e" opacity="0.18"/>
+  <circle cx="210" cy="540" r="190" fill="#14b8a6" opacity="0.12"/>
+  <rect x="105" y="118" width="990" height="394" rx="28" fill="#0f172a" stroke="#1f2937" stroke-width="3"/>
+  <text x="140" y="205" fill="#4ade80" font-family="Arial, sans-serif" font-size="28" font-weight="700">PYTHON + TABLEAU</text>
+  <text x="140" y="285" fill="#f8fafc" font-family="Arial, sans-serif" font-size="68" font-weight="700">EV Dashboard</text>
+  <text x="140" y="350" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="30">Electric vehicle trends, adoption patterns, and reporting</text>
+  <rect x="140" y="402" width="162" height="52" rx="26" fill="#15803d"/>
+  <text x="183" y="436" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Python</text>
+  <rect x="322" y="402" width="174" height="52" rx="26" fill="#0f766e"/>
+  <text x="361" y="436" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Insights</text>
+</svg>
